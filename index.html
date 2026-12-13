@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elite Cafe | المنيو</title>
+<meta name="description" content="منيو Elite Cafe: مشروبات ساخنة، قهوة، عصائر، سموذي، حلويات ووافل.">
+<meta name="theme-color" content="#12362c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>&#9749;</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#12362c;--g2:#1d5443;--gold:#c9a227;--cream:#f7f1e3;--card:#fffdf6;--ink:#1e2a24;--mut:#7d8a80;--line:#e6dcc6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Cairo,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--cream);
+background-image:radial-gradient(1100px 520px at 85% -12%,#fff9ea 0,transparent 60%),radial-gradient(800px 460px at -10% 8%,#eef3ea 0,transparent 55%);background-attachment:fixed}
+header{position:relative;background:linear-gradient(165deg,var(--g),var(--g2));color:#f6efdd;padding:30px 18px 24px;text-align:center}
+header:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.badge{width:92px;height:92px;margin:0 auto 12px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;
+background:radial-gradient(circle at 30% 20%,#215f4a,#0d2a22);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.badge b{font-family:"Cormorant Garamond",serif;font-size:19px;color:#f6e9c6;line-height:1}
+.badge i{display:block;font-style:normal;font-size:8px;letter-spacing:3px;color:var(--gold);margin-top:5px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:42px;letter-spacing:3px;margin:4px 0 0;line-height:1}
+h1 span{display:block;font-family:Cairo,sans-serif;font-size:11px;font-weight:600;letter-spacing:7px;color:var(--gold);margin-top:8px}
+.tag{margin:12px auto 0;font-size:13px;color:#dce9e2}
+.tag em{font-style:normal;color:var(--gold);font-weight:600}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,241,227,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:9px 12px 7px}
+.barin{max-width:720px;margin:0 auto}
+#q{width:100%;border:1px solid var(--line);background:#fffdf7;border-radius:12px;padding:9px 12px;font:inherit;font-size:13px;color:var(--ink);outline:none}
+#q:focus{border-color:var(--g2);box-shadow:0 0 0 3px rgba(29,84,67,.09)}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:11.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:#fffdf7;color:#41564b;text-decoration:none;white-space:nowrap}
+.chip.on{background:var(--g);border-color:var(--g);color:#f4e8c8}
+main{max-width:720px;margin:0 auto;padding:4px 12px 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px 8px;margin:14px 0;box-shadow:0 6px 18px rgba(18,54,44,.06)}
+.sec{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;padding-bottom:9px;border-bottom:1px dashed #e2d8bf;font-size:17px;font-weight:800;color:var(--g)}
+.sec small{font-family:"Cormorant Garamond",serif;font-size:11.5px;letter-spacing:2.5px;color:var(--gold);text-transform:uppercase;font-weight:600;margin-inline-start:auto}
+.grp{display:inline-block;font-size:11px;font-weight:600;color:var(--g2);background:#f0eee0;border-radius:999px;padding:3px 10px;margin:10px 0 2px}
+.row{display:flex;align-items:center;padding:7px 2px;border-bottom:1px solid #f4efe2}
+.row:last-child{border-bottom:0}
+.nm{display:flex;flex-direction:column;min-width:0}
+.nm b{font-size:14.5px;font-weight:600;line-height:1.5}
+.nm span{font-size:10.5px;color:var(--mut);direction:ltr;unicode-bidi:isolate;text-align:start;line-height:1.4}
+.nm .fl{font-size:10px;color:var(--mut);direction:rtl;margin-top:2px}
+.dots{flex:1;min-width:12px;border-bottom:1px dotted #d9cfb6;margin:0 6px;transform:translateY(3px)}
+.pr{display:flex;align-items:baseline;gap:3px;font-weight:800;color:var(--g2);font-size:15px;white-space:nowrap}
+.pr i{font-style:normal;font-size:9.5px;font-weight:600;color:var(--mut);white-space:nowrap}
+.bd{font-size:9px;font-weight:700;color:#fff;background:#b3241f;border-radius:6px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+footer{margin-top:10px;background:linear-gradient(165deg,var(--g),var(--g2));color:#e8f0ea;text-align:center;padding:26px 18px 30px;border-top:3px solid var(--gold)}
+footer p{margin:0 0 8px;font-size:12.5px}
+footer .thx{font-size:14px}
+footer .thx em{font-family:"Cormorant Garamond",serif;font-style:normal;font-size:17px;color:var(--gold);letter-spacing:1px}
+.call{display:inline-block;margin:6px 0 10px;padding:10px 18px;border-radius:999px;background:var(--gold);color:#241c00;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.5px}
+.fine{color:#a9c3b7;font-size:11px}
+.note{margin:14px 4px 0;font-size:11.5px;color:var(--mut);text-align:center;letter-spacing:.2px}
+.empty{display:none;text-align:center;color:var(--mut);font-size:13px;padding:24px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="badge"><div><b>Elite cafe</b><i>PREMIUM</i></div></div>
+  <h1>ELITE<span>CAFE</span></h1>
+  <p class="tag"><em id="tg"></em></p>
+</header>
+<div class="bar"><div class="barin">
+  <input id="q" type="search" placeholder="دوّر على مشروب أو حاجة حلوة…" aria-label="بحث في المنيو">
+  <nav id="chips" aria-label="أقسام المنيو"></nav>
+</div></div>
+<main id="menu"><p class="note">الأسعار بالجنيه المصري</p></main>
+<p class="empty" id="empty">مفيش نتايج مطابقة</p>
+<footer>
+  <p class="thx">شكرًا لاختياركم <em>Elite Cafe</em></p>
+  <a class="call" id="call" href="#">اتصل بينا</a>
+  <p class="fine">We're here to sweeten your day</p>
+</footer>
+<script src="menu.js"></script>
+<script>
+(function(){
+  var M = window.MENU, menu = document.getElementById('menu'), chips = document.getElementById('chips');
+  document.getElementById('tg').textContent = M.tagline;
+  var call = document.getElementById('call');
+  call.href = 'tel:' + M.phone;
+  call.textContent = 'اتصل بينا · ' + M.phone;
+  M.sections.forEach(function(sec, i){
+    var id = 's' + i, html = '', card = document.createElement('section');
+    card.className = 'card'; card.id = id;
+    sec.items.forEach(function(it){
+      if (it[0] === '#') { html += '<h3 class="grp">' + it[1] + '</h3>'; return; }
+      var extra = it[3] || '';
+      var bd = extra === 'جديد' ? '<span class="bd">جديد</span>' : '';
+      var fl = extra && extra !== 'جديد' ? '<span class="fl">' + extra + '</span>' : '';
+      html += '<div class="row"><div class="nm"><b>' + it[0] + bd + '</b><span>' + it[1] + '</span>' + fl + '</div>' +
+              '<div class="dots"></div><div class="pr">' + it[2] + '</div></div>';
+    });
+    card.innerHTML = '<h2 class="sec">' + sec.t + '<small>' + sec.e + '</small></h2><div class="items">' + html + '</div>';
+    menu.appendChild(card);
+    var c = document.createElement('a');
+    c.href = '#' + id; c.className = 'chip'; c.textContent = sec.t;
+    chips.appendChild(c);
+  });
+
+  var q = document.getElementById('q'), empty = document.getElementById('empty');
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase(), shown = 0;
+    [].forEach.call(menu.querySelectorAll('.card'), function(card){
+      var any = false;
+      [].forEach.call(card.querySelectorAll('.row'), function(r){
+        var hit = !v || r.textContent.toLowerCase().indexOf(v) > -1;
+        r.style.display = hit ? '' : 'none';
+        if (hit) any = true;
+      });
+      var kids = card.querySelector('.items').children;
+      for (var i = 0; i < kids.length; i++) {
+        if (kids[i].className === 'grp') {
+          var j = i + 1, vis = false;
+          while (j < kids.length && kids[j].className !== 'grp') {
+            if (kids[j].style.display !== 'none') vis = true;
+            j++;
+          }
+          kids[i].style.display = (!v || vis) ? '' : 'none';
+        }
+      }
+      card.style.display = (!v || any) ? '' : 'none';
+      if (!v || any) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  });
+
+  if ('IntersectionObserver' in window) {
+    var links = [].slice.call(chips.children);
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        links.forEach(function(l){ l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    [].forEach.call(menu.querySelectorAll('.card'), function(c){ io.observe(c); });
+  }
+})();
+</script>
+</body>
+</html>
