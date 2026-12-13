@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elite Cafe | المنيو</title>
+<meta name="description" content="منيو Elite Cafe: مشروبات ساخنة، قهوة، عصائر، سموذي، حلويات ووافل.">
+<meta name="theme-color" content="#12362c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>&#9749;</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#12362c;--g2:#1d5443;--gold:#c9a227;--cream:#f7f1e3;--card:#fffdf6;--ink:#1e2a24;--mut:#7d8a80;--line:#e6dcc6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Cairo,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--cream);
+background-image:radial-gradient(1100px 520px at 85% -12%,#fff9ea 0,transparent 60%),radial-gradient(800px 460px at -10% 8%,#eef3ea 0,transparent 55%);background-attachment:fixed}
+header{position:relative;background:linear-gradient(165deg,var(--g),var(--g2));color:#f6efdd;padding:30px 18px 24px;text-align:center}
+header:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.badge{width:92px;height:92px;margin:0 auto 12px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;
+background:radial-gradient(circle at 30% 20%,#215f4a,#0d2a22);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.badge b{font-family:"Cormorant Garamond",serif;font-size:19px;color:#f6e9c6;line-height:1}
+.badge i{display:block;font-style:normal;font-size:8px;letter-spacing:3px;color:var(--gold);margin-top:5px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:42px;letter-spacing:3px;margin:4px 0 0;line-height:1}
+h1 span{display:block;font-family:Cairo,sans-serif;font-size:11px;font-weight:600;letter-spacing:7px;color:var(--gold);margin-top:8px}
+.tag{margin:12px auto 0;font-size:13px;color:#dce9e2}
+.tag em{font-style:normal;color:var(--gold);font-weight:600}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,241,227,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:9px 12px 7px}
+.barin{max-width:720px;margin:0 auto}
+#q{width:100%;border:1px solid var(--line);background:#fffdf7;border-radius:12px;padding:9px 12px;font:inherit;font-size:13px;color:var(--ink);outline:none}
+#q:focus{border-color:var(--g2);box-shadow:0 0 0 3px rgba(29,84,67,.09)}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:11.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:#fffdf7;color:#41564b;text-decoration:none;white-space:nowrap}
+.chip.on{background:var(--g);border-color:var(--g);color:#f4e8c8}
+main{max-width:720px;margin:0 auto;padding:4px 12px 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px 8px;margin:14px 0;box-shadow:0 6px 18px rgba(18,54,44,.06)}
+.sec{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;padding-bottom:9px;border-bottom:1px dashed #e2d8bf;font-size:17px;font-weight:800;color:var(--g)}
+.sec small{font-family:"Cormorant Garamond",serif;font-size:11.5px;letter-spacing:2.5px;color:var(--gold);text-transform:uppercase;font-weight:600;margin-inline-start:auto}
+.grp{display:inline-block;font-size:11px;font-weight:600;color:var(--g2);background:#f0eee0;border-radius:999px;padding:3px 10px;margin:10px 0 2px}
+.row{display:flex;align-items:center;padding:7px 2px;border-bottom:1px solid #f4efe2}
+.row:last-child{border-bottom:0}
+.nm{display:flex;flex-direction:column;min-width:0}
+.nm b{font-size:14.5px;font-weight:600;line-height:1.5}
+.nm span{font-size:10.5px;color:var(--mut);direction:ltr;unicode-bidi:isolate;text-align:start;line-height:1.4}
+.nm .fl{font-size:10px;color:var(--mut);direction:rtl;margin-top:2px}
+.dots{flex:1;min-width:12px;border-bottom:1px dotted #d9cfb6;margin:0 6px;transform:translateY(3px)}
+.pr{display:flex;align-items:baseline;gap:3px;font-weight:800;color:var(--g2);font-size:15px;white-space:nowrap}
+.pr i{font-style:normal;font-size:9.5px;font-weight:600;color:var(--mut);white-space:nowrap}
+.bd{font-size:9px;font-weight:700;color:#fff;background:#b3241f;border-radius:6px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+footer{margin-top:10px;background:linear-gradient(165deg,var(--g),var(--g2));color:#e8f0ea;text-align:center;padding:26px 18px 30px;border-top:3px solid var(--gold)}
+footer p{margin:0 0 8px;font-size:12.5px}
+footer .thx{font-size:14px}
+footer .thx em{font-family:"Cormorant Garamond",serif;font-style:normal;font-size:17px;color:var(--gold);letter-spacing:1px}
+.call{display:inline-block;margin:6px 0 10px;padding:10px 18px;border-radius:999px;background:var(--gold);color:#241c00;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.5px}
+.fine{color:#a9c3b7;font-size:11px}
+.note{margin:14px 4px 0;font-size:11.5px;color:var(--mut);text-align:center;letter-spacing:.2px}
+.empty{display:none;text-align:center;color:var(--mut);font-size:13px;padding:24px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="badge"><div><b>Elite cafe</b><i>PREMIUM</i></div></div>
+  <h1>ELITE<span>CAFE</span></h1>
+  <p class="tag"><em id="tg"></em></p>
+</header>
+<div class="bar"><div class="barin">
+  <input id="q" type="search" placeholder="دوّر على مشروب أو حاجة حلوة…" aria-label="بحث في المنيو">
+  <nav id="chips" aria-label="أقسام المنيو"></nav>
+</div></div>
+<main id="menu"><p class="note">الأسعار بالجنيه المصري</p></main>
+<p class="empty" id="empty">مفيش نتايج مطابقة</p>
+<footer>
+  <p class="thx">شكرًا لاختياركم <em>Elite Cafe</em></p>
+  <a class="call" id="call" href="#">اتصل بينا</a>
+  <p class="fine">We're here to sweeten your day</p>
+</footer>
+<script>
+window.MENU = {
+  brand: "Elite Cafe",
+  tagline: "عشان نحلي يومك",
+  sub: "We're here to sweeten your day",
+  phone: "01007039080",
+  sections: [
+    { t: "مشروبات ساخنة", e: "Hot Drinks", items: [
+      ["#", "شاي / Tea"],
+      ["شاي", "Tea", 25],
+      ["شاي براد", "Teapot Tea", 50],
+      ["شاي فليفر", "Flavored Tea", 30],
+      ["شاي كرك", "Karak Tea", 50],
+      ["شاي أخضر", "Green Tea", 30],
+      ["#", "أعشاب / Herbs"],
+      ["أعشاب", "Herbs", 30],
+      ["مشكل أعشاب", "Mixed Herbs", 45],
+      ["قرفة زنجبيل", "Cinnamon Ginger", 35],
+      ["هوت سيدر", "Hot Cider", 45],
+      ["#", "هوت شوكليت / Hot Chocolate"],
+      ["هوت شوكليت كلاسيك", "Hot Chocolate Classic", 60],
+      ["هوت شوكليت نوتيلا", "Hot Chocolate Nutella", 65],
+      ["هوت شوكليت أوريو", "Hot Chocolate Oreo", 70],
+      ["هوت لوتس", "Hot Lotus", 65],
+      ["#", "سحلب / Sahlab"],
+      ["سحلب كلاسيك", "Classic Sahlab", 50],
+      ["سحلب لوتس", "Lotus Sahlab", 60],
+      ["سحلب نوتيلا", "Nutella Sahlab", 65],
+      ["سحلب بيستاشيو", "Pistachio Sahlab", 80]
+    ]},
+    { t: "قهوة", e: "Coffee", items: [
+      ["قهوة تركي سنجل", "Turkish Coffee Single", 40],
+      ["قهوة تركي دبل", "Turkish Coffee Double", 50],
+      ["إسبريسو سنجل", "Espresso Single", 30],
+      ["إسبريسو دبل", "Espresso Double", 50],
+      ["إسبريسو أفوكاتو", "Espresso Avocato", 70],
+      ["ماكياتو سنجل", "Macchiato Single", 50],
+      ["ماكياتو دبل", "Macchiato Double", 60],
+      ["#", "قهوة بنكهات / Flavored"],
+      ["قهوة بندق", "Hazelnut Coffee", 55],
+      ["قهوة فرنساوي", "French Coffee", 50],
+      ["قهوة نوتيلا", "Nutella Coffee", 55],
+      ["#", "قهوة عالمية / Specialty"],
+      ["نسكافيه", "Nescafe", 60],
+      ["كابتشينو", "Cappuccino", 65],
+      ["فلات وايت", "Flat White", 70],
+      ["كورتادو", "Cortado Coffee", 60],
+      ["أمريكان كوفي", "Americano Coffee", 60],
+      ["موكا", "Mocha", 65],
+      ["وايت موكا", "White Mocha", 70],
+      ["هوت لاتيه", "Hot Latte", 65],
+      ["إسبانيش لاتيه", "Spanish Latte", 80],
+      ["لوتس لاتيه", "Lotus Latte", 70],
+      ["هوت كاراميل ماكياتو", "Hot Caramel Macchiato", 80]
+    ]},
+    { t: "عصائر", e: "Juice", items: [
+      ["عصير مانجو", "Mango Juice", 65],
+      ["عصير فراولة", "Strawberry Juice", 60],
+      ["عصير جوافة", "Guava Juice", 60],
+      ["عصير بطيخ", "Watermelon Juice", 65],
+      ["عصير بلح", "Date Juice", 65],
+      ["عصير ليمون", "Lemon Juice", 50],
+      ["عصير ليمون نعناع", "Lemon Mint Juice", 60],
+      ["عصير موز", "Banana Juice", 60],
+      ["عصير كيوي", "Kiwi Juice", 80]
+    ]},
+    { t: "سموذي", e: "Smoothie", items: [
+      ["مانجو", "Mango", 70],
+      ["فراولة", "Strawberry", 65],
+      ["بلوبيري", "Blueberry", 65],
+      ["ميكس بيري", "Mixed Berry", 65],
+      ["بطيخ", "Watermelon", 65],
+      ["بطيخ نعناع", "Watermelon Mint", 65],
+      ["جوافة نعناع", "Guava Mint", 65],
+      ["ليمون نعناع", "Lemon Mint", 60]
+    ]},
+    { t: "آيس كوفي", e: "Ice Coffee", items: [
+      ["آيس لاتيه", "Iced Latte", 70],
+      ["آيس إسبانيش لاتيه", "Iced Spanish Latte", 85],
+      ["آيس كاراميل ماكياتو", "Iced Caramel Macchiato", 85],
+      ["آيس موكا", "Iced Mocha", 85],
+      ["آيس وايت موكا", "Iced White Mocha", 85]
+    ]},
+    { t: "فرابيه", e: "Frappé", items: [
+      ["فرابيه كيندر", "Kendar Frappé", 75],
+      ["فرابيه لوتس", "Lotus Frappé", 75],
+      ["فرابيه موكا", "Mocha Frappé", 85],
+      ["فرابيه وايت موكا", "White Mocha Frappé", 85]
+    ]},
+    { t: "ميكس سموذي", e: "Mix Smoothie", items: [
+      ["بلو ليمون", "Blue Lemon", 65],
+      ["مانجو باشون", "Mango Passion", 70],
+      ["مانجو كيوي موز", "Mango Kiwi Banana", 80],
+      ["مانجو موز", "Mango Banana", 70],
+      ["مانجو جوز هند", "Mango Coconut", 75],
+      ["بلح موز", "Date Banana", 75],
+      ["إيليت", "Elite", 80]
+    ]},
+    { t: "موهيتو", e: "Mojito", items: [
+      ["موهيتو كلاسيك", "Classic Mojito", 70],
+      ["موهيتو بلوبيري", "Blueberry Mojito", 75],
+      ["موهيتو باشون", "Passion Mojito", 75],
+      ["موهيتو ريدبول", "Red Bull Mojito", 110],
+      ["موهيتو مانجو", "Mango Mojito", 80],
+      ["موهيتو خوخ", "Peach Mojito", 80],
+      ["موهيتو جوز هند", "Coconut Mojito", 75],
+      ["موهيتو إيليت", "Elite Mojito", 90]
+    ]},
+    { t: "إضافات", e: "Extra", items: [
+      ["إكسترا فليفر", "Extra Flavor", 20],
+      ["إكسترا لبن", "Extra Milk", 20],
+      ["إكسترا أوريو", "Extra Oreo", 20],
+      ["إكسترا عسل", "Extra Honey", 15],
+      ["إكسترا فستق", "Extra Pistachios", 30],
+      ["إكسترا مكسرات", "Extra Nuts", 25],
+      ["إكسترا صوص", "Extra Sauce", 25]
+    ]},
+    { t: "مشروبات غازية", e: "Soft Drinks", items: [
+      ["مياه معدنية", "Mineral Water", 10],
+      ["كانز (بيبسي - سفن)", "Cans (Pepsi - Seven)", 35],
+      ["بريل", "Brill", 40],
+      ["تويست", "Twist", 35],
+      ["سفن", "V- Seven", 40],
+      ["ريدبول", "Redbull", 85]
+    ]},
+    { t: "ميلك شيك", e: "Milk Shake", items: [
+      ["فانيليا", "Vanilla", 65],
+      ["كراميل", "Caramel", 75],
+      ["فراولة", "Strawberry", 75],
+      ["مانجو", "Mango", 75],
+      ["بلوبيري", "Blueberry", 75],
+      ["نعناع", "Mint", 75],
+      ["أوريو", "Oreo", 75],
+      ["نوتيلا", "Nutella", 80],
+      ["أوريو نوتيلا", "Oreo Nutella", 80],
+      ["لوتس", "Lotus", 80],
+      ["باشون مانجو", "Passion Mango", 80],
+      ["نوتيلا موز", "Nutella Banana", 80],
+      ["كيندر", "Kendar", 80],
+      ["بيستاشيو", "Pestashio", 95],
+      ["جوز هند", "Coconut", 80]
+    ]},
+    { t: "زبادي", e: "Yogurt", items: [
+      ["زبادي عسل", "Honey Yogurt", 65],
+      ["زبادي مانجو", "Mango Yogurt", 70],
+      ["زبادي فراولة", "Strawberry Yogurt", 70],
+      ["زبادي بلوبيري", "Blueberry Yogurt", 70],
+      ["زبادي إيليت", "Elite Yogurt", 90]
+    ]},
+    { t: "آيس كريم", e: "Ice Cream", items: [
+      ["بولتين", "Two Bowls", 50],
+      ["ثلاث بولا", "Three Bowls", 60]
+    ]},
+    { t: "بوبا", e: "Boba", items: [
+      ["ميلك شيك بوبا", "Boba Milkshake", 95, "بلوبيري - مانجو - فراولة - باشون"],
+      ["موهيتو بوبا", "Boba Mojito", 95, "بلوبيري - مانجو - فراولة - باشون"]
+    ]},
+    { t: "أفوكادو", e: "Avocado", items: [
+      ["أفوكادو مكسرات", "Avocado Nuts", 100],
+      ["أفوكادو مانجو", "Avocado Mango", 110],
+      ["أفوكادو موز", "Avocado Banana", 110],
+      ["أفوكادو بلح", "Avocado Dates", 120],
+      ["أفوكادو كيوي", "Avocado Kiwi", 125],
+      ["أفوكادو إيليت", "Avocado Elite", 150]
+    ]},
+    { t: "حلويات", e: "Dessert", items: [
+      ["شوكليت كيك", "Chocolate Cake", 85],
+      ["مولتن كيك", "Molten Cake", 90],
+      ["براونيز نوتيلا", "Brownies", 85],
+      ["ريد فلفيت", "Red Velvet", 90],
+      ["تيراميسو", "Tiramisu", 95],
+      ["ليزي كيك", "Lazy Cake", 90, "جديد"],
+      ["لوتس كيك", "Lotus Cake", 95],
+      ["كاروت كيك", "Carrot Cake", 90],
+      ["تشيز كيك بيستاشيو", "Cheesecake Pestashio", 100],
+      ["تشيز كيك صوص", "Cheesecake Sauce", 90, "نوتيلا - لوتس - كيندر - فراولة - بيستاشيو"]
+    ]},
+    { t: "بان كيك", e: "Pancake", items: [
+      ["بان كيك كيندر", "Kendar Pancake", 65],
+      ["بان كيك أوريو نوتيلا", "Oreo Nutella Pancake", 75],
+      ["بان كيك لوتس", "Lotus Pancake", 65],
+      ["بان كيك نوتيلا", "Nutella Pancake", 65],
+      ["بان كيك وايت لوتس", "White Chocolate Lotus Pancake", 65],
+      ["بان كيك نوتيلا × لوتس", "Nutella x Lotus Pancake", 75],
+      ["بان كيك نوتيلا كيندر", "Nutella x Kendar Pancake", 75],
+      ["بان كيك كيندر بيستاشيو", "Kendar x Pestashio Pancake", 85],
+      ["بان كيك نوتيلا لوتس كيندر", "Nutella x Lotus x Kendar Pancake", 85],
+      ["بان كيك نوتيلا بيستاشيو", "Nutella x Pestashio Pancake", 85]
+    ]},
+    { t: "سينابون", e: "Cinnamon", items: [
+      ["سينابون كلاسيك", "Classic Cinnamon Roll", 70],
+      ["سينابون نوتيلا", "Cinnamon Nutella", 85],
+      ["سينابون لوتس", "Cinnamon Lotus", 85],
+      ["سينابون كيندر", "Cinnamon Kendar", 85],
+      ["سينابون بيستاشيو", "Cinnamon Pestashio", 100]
+    ]},
+    { t: "وافل", e: "Waffle", items: [
+      ["وافل لوتس", "Lotus Waffle", 75],
+      ["وافل نوتيلا", "Nutella Waffle", 75],
+      ["وافل نوتيلا × كيندر", "Nutella x Kendar Waffle", 80],
+      ["وافل نوتيلا × مانجو", "Nutella x Mango Waffle", 80],
+      ["وافل نوتيلا × لوتس", "Nutella x Lotus Waffle", 80],
+      ["وافل أوريو × نوتيلا", "Oreo x Nutella Waffle", 85],
+      ["وافل نوتيلا × وايت", "Nutella x White Waffle", 85],
+      ["وافل بيستاشيو × كيندر", "Kendar x Pestashio Waffle", 95],
+      ["وافل لوتس × بيستاشيو", "Pestashio x Lotus Waffle", 95],
+      ["وافل نوتيلا × بيستاشيو", "Nutella x Pestashio Waffle", 95]
+    ]}
+  ]
+};
+
+</script>
+<script>
+(function(){
+  var M = window.MENU, menu = document.getElementById('menu'), chips = document.getElementById('chips');
+  document.getElementById('tg').textContent = M.tagline;
+  var call = document.getElementById('call');
+  call.href = 'tel:' + M.phone;
+  call.textContent = 'اتصل بينا · ' + M.phone;
+  M.sections.forEach(function(sec, i){
+    var id = 's' + i, html = '', card = document.createElement('section');
+    card.className = 'card'; card.id = id;
+    sec.items.forEach(function(it){
+      if (it[0] === '#') { html += '<h3 class="grp">' + it[1] + '</h3>'; return; }
+      var extra = it[3] || '';
+      var bd = extra === 'جديد' ? '<span class="bd">جديد</span>' : '';
+      var fl = extra && extra !== 'جديد' ? '<span class="fl">' + extra + '</span>' : '';
+      html += '<div class="row"><div class="nm"><b>' + it[0] + bd + '</b><span>' + it[1] + '</span>' + fl + '</div>' +
+              '<div class="dots"></div><div class="pr">' + it[2] + '</div></div>';
+    });
+    card.innerHTML = '<h2 class="sec">' + sec.t + '<small>' + sec.e + '</small></h2><div class="items">' + html + '</div>';
+    menu.appendChild(card);
+    var c = document.createElement('a');
+    c.href = '#' + id; c.className = 'chip'; c.textContent = sec.t;
+    chips.appendChild(c);
+  });
+
+  var q = document.getElementById('q'), empty = document.getElementById('empty');
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase(), shown = 0;
+    [].forEach.call(menu.querySelectorAll('.card'), function(card){
+      var any = false;
+      [].forEach.call(card.querySelectorAll('.row'), function(r){
+        var hit = !v || r.textContent.toLowerCase().indexOf(v) > -1;
+        r.style.display = hit ? '' : 'none';
+        if (hit) any = true;
+      });
+      var kids = card.querySelector('.items').children;
+      for (var i = 0; i < kids.length; i++) {
+        if (kids[i].className === 'grp') {
+          var j = i + 1, vis = false;
+          while (j < kids.length && kids[j].className !== 'grp') {
+            if (kids[j].style.display !== 'none') vis = true;
+            j++;
+          }
+          kids[i].style.display = (!v || vis) ? '' : 'none';
+        }
+      }
+      card.style.display = (!v || any) ? '' : 'none';
+      if (!v || any) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  });
+
+  if ('IntersectionObserver' in window) {
+    var links = [].slice.call(chips.children);
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        links.forEach(function(l){ l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    [].forEach.call(menu.querySelectorAll('.card'), function(c){ io.observe(c); });
+  }
+})();
+</script>
+<script>
+/* ============================================================
+   Elite Cafe — طبقة الطلب
+   كارت + زرار إضافة على كل صنف + توصيل/استلام + إرسال الطلب على واتساب
+   الرقم بيتقرأ من menu.js (phone) — غيّره من هناك لو اتغير.
+   ============================================================ */
+(function () {
+  'use strict';
+  var M = window.MENU || {};
+  var rawPhone = String(M.phone || '01007039080').replace(/\D/g, '');
+  var WA = rawPhone.replace(/^0+/, '20');
+  var KEY = 'elite_order_v1';
+
+  var cart = {};
+  try { cart = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { cart = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} }
+
+  var items = {}, seq = [];
+
+  /* ---------- styles ---------- */
+  var css = [
+    '.oc{display:flex;align-items:center;gap:3px;margin-inline-start:7px;flex:0 0 auto}',
+    '.oc button{width:29px;height:29px;border-radius:50%;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font:700 17px/1 Cairo,sans-serif;border:1px solid var(--gold);background:#fffdf6;color:var(--g)}',
+    '.oc .ocp{background:var(--g);border-color:var(--g);color:#f4e8c8}',
+    '.oc .ocq{display:none;min-width:19px;justify-content:center;font:700 13px Cairo,sans-serif;color:var(--g2)}',
+    '.oc .ocm{display:none}',
+    '.oc[data-q]:not([data-q="0"]) .ocm,.oc[data-q]:not([data-q="0"]) .ocq{display:inline-flex}',
+    'body.ordbar-on{padding-bottom:88px}',
+    '#ordbar{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px 12px;pointer-events:none}',
+    '#ordbar .in{pointer-events:auto;max-width:696px;margin:0 auto;display:flex;align-items:center;gap:10px;background:linear-gradient(165deg,var(--g),var(--g2));color:#f6efdd;border:1px solid var(--gold);border-radius:16px;padding:10px 12px;box-shadow:0 12px 28px rgba(12,36,29,.32)}',
+    '#ordbar .cnt{flex:1;min-width:0;font-size:12.5px;line-height:1.45}',
+    '#ordbar .cnt b{font-size:14px}',
+    '#ordbar .cnt em{font-style:normal;display:block;color:#a9c3b7;font-size:10.5px}',
+    '#ordbar .go{border:0;border-radius:999px;background:var(--gold);color:#241c00;font:800 13.5px Cairo,sans-serif;padding:10px 16px;cursor:pointer;white-space:nowrap}',
+    '#ordbar[hidden]{display:none}',
+    '#ordsheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}',
+    '#ordsheet[hidden]{display:none}',
+    '#ordsheet .back{position:absolute;inset:0;background:rgba(10,26,21,.55)}',
+    '#ordsheet .panel{position:relative;width:100%;max-width:520px;max-height:92vh;display:flex;flex-direction:column;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -12px 40px rgba(0,0,0,.3)}',
+    '#ordsheet .head{display:flex;align-items:center;gap:10px;padding:14px 16px 10px;border-bottom:1px solid var(--line)}',
+    '#ordsheet .head h3{margin:0;font-size:16px;color:var(--g)}',
+    '#ordsheet .head .x{margin-inline-start:auto;border:1px solid var(--line);background:#fffdf7;color:var(--g);width:32px;height:32px;border-radius:50%;font:700 18px/1 Cairo,sans-serif;cursor:pointer}',
+    '#ordsheet .body{overflow:auto;padding:6px 16px 4px}',
+    '#ordsheet .li{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #f4efe2;font-size:13px}',
+    '#ordsheet .li .nm2{flex:1;min-width:0}',
+    '#ordsheet .li .nm2 b{font-weight:600;display:block;line-height:1.45}',
+    '#ordsheet .li .nm2 span{font-size:10.5px;color:var(--mut);direction:ltr;unicode-bidi:isolate;display:block;text-align:start}',
+    '#ordsheet .li .lp{font-weight:800;color:var(--g2);white-space:nowrap;font-size:13px}',
+    '#ordsheet .li .sq{display:flex;align-items:center;gap:4px;flex:0 0 auto}',
+    '#ordsheet .li .sq button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fffdf7;color:var(--g);font:700 15px/1 Cairo,sans-serif;padding:0;cursor:pointer}',
+    '#ordsheet .li .sq b{min-width:16px;text-align:center;font-size:13px;color:var(--g2)}',
+    '#ordsheet .empty2{padding:22px 0;text-align:center;color:var(--mut);font-size:13px}',
+    '#ordsheet .tp{display:flex;gap:8px;margin:14px 0 4px}',
+    '#ordsheet .tp label{flex:1;position:relative;cursor:pointer}',
+    '#ordsheet .tp input{position:absolute;opacity:0;width:0;height:0}',
+    '#ordsheet .tp span{display:block;text-align:center;border:1px solid var(--line);background:#fffdf7;border-radius:12px;padding:10px 6px;font-size:13px;font-weight:600;color:#41564b}',
+    '#ordsheet .tp input:checked + span{background:var(--g);border-color:var(--g);color:#f4e8c8}',
+    '#ordsheet .f{display:block;margin:10px 0 0;font-size:11.5px;font-weight:600;color:#41564b}',
+    '#ordsheet .f input{display:block;width:100%;margin-top:5px;border:1px solid var(--line);background:#fffdf7;border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;color:var(--ink);outline:none}',
+    '#ordsheet .tot{display:flex;align-items:baseline;justify-content:space-between;margin:14px 0 0;padding-top:12px;border-top:1px dashed #e2d8bf;font-size:14px;font-weight:800;color:var(--g)}',
+    '#ordsheet .tot b{font-size:18px;color:var(--g2)}',
+    '#ordsheet .hint{margin:4px 0 0;font-size:10.5px;color:var(--mut)}',
+    '#ordsheet .err{margin:8px 0 0;font-size:12px;font-weight:600;color:#b3241f}',
+    '#ordsheet .err[hidden]{display:none}',
+    '#ordsheet .foot{padding:10px 16px 16px;border-top:1px solid var(--line);background:#fffdf6}',
+    '#ordsheet .send{width:100%;border:0;border-radius:14px;background:#25d366;color:#0b2e1c;font:800 15px Cairo,sans-serif;padding:14px;cursor:pointer}',
+    '#ordsheet .send:disabled{opacity:.55;cursor:default}',
+    '#ordsheet .small{margin:7px 0 0;text-align:center;font-size:10.5px;color:var(--mut)}',
+    'footer .call.wa{background:#25d366;color:#082b19;margin-inline-start:8px}',
+    '@media(min-width:560px){#ordsheet{align-items:center}#ordsheet .panel{border-radius:20px;max-height:86vh}}'
+  ].join('\n');
+  var st = document.createElement('style');
+  st.textContent = css;
+  document.head.appendChild(st);
+
+  /* ---------- add buttons on every item ---------- */
+  var cards = document.querySelectorAll('#menu .card');
+  (M.sections || []).forEach(function (sec, si) {
+    var card = cards[si];
+    if (!card) return;
+    var rows = card.querySelectorAll('.row'), k = 0;
+    sec.items.forEach(function (it) {
+      if (!it || it[0] === '#') return;
+      var row = rows[k], idx = k;
+      k++;
+      var price = parseFloat(it[2]);
+      if (!row || !isFinite(price)) return;
+      var key = si + ':' + idx;
+      items[key] = { n: it[0], en: it[1] || '', p: price, s: sec.t };
+      seq.push(key);
+      var d = document.createElement('div');
+      d.className = 'oc';
+      d.setAttribute('data-k', key);
+      d.setAttribute('data-q', '0');
+      d.innerHTML = '<button type="button" class="ocm" data-a="-" aria-label="قلل ' + it[0] + '">\u2212</button>' +
+        '<span class="ocq">0</span>' +
+        '<button type="button" class="ocp" data-a="+" aria-label="أضف ' + it[0] + '">+</button>';
+      row.appendChild(d);
+    });
+  });
+
+  /* ---------- state ---------- */
+  function qty(k) { return cart[k] || 0; }
+  function count() { var c = 0, k; for (k in cart) c += cart[k]; return c; }
+  function total() { var t = 0, k; for (k in cart) if (items[k]) t += cart[k] * items[k].p; return t; }
+  function add(k, d) {
+    if (!items[k]) return;
+    var q = qty(k) + d;
+    if (q > 99) q = 99;
+    if (q <= 0) delete cart[k]; else cart[k] = q;
+    save(); paint(k); bar();
+    if (sheet && !sheet.hidden) list();
+  }
+  function paint(k) {
+    var el = document.querySelector('.oc[data-k="' + k + '"]');
+    if (!el) return;
+    el.setAttribute('data-q', String(qty(k)));
+    el.querySelector('.ocq').textContent = qty(k);
+  }
+  function paintAll() { for (var k in items) paint(k); }
+
+  document.getElementById('menu').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.oc button') : null;
+    if (!b) return;
+    var k = b.parentNode.getAttribute('data-k');
+    add(k, b.getAttribute('data-a') === '+' ? 1 : -1);
+  });
+
+  /* ---------- bar ---------- */
+  var barEl = document.createElement('div');
+  barEl.id = 'ordbar';
+  barEl.hidden = true;
+  barEl.innerHTML = '<div class="in"><div class="cnt"><b class="n">0</b> صنف · <b class="t">0</b> جنيه<em>طلبك بيتجمع هنا</em></div>' +
+    '<button type="button" class="go" id="ordgo">أكمل الطلب</button></div>';
+  document.body.appendChild(barEl);
+
+  function bar() {
+    var c = count();
+    barEl.hidden = !c;
+    document.body.classList.toggle('ordbar-on', !!c);
+    barEl.querySelector('.n').textContent = c;
+    barEl.querySelector('.t').textContent = total();
+    if (send) send.disabled = !c;
+  }
+
+  /* ---------- sheet ---------- */
+  var sheet = document.createElement('div');
+  sheet.id = 'ordsheet';
+  sheet.hidden = true;
+  sheet.innerHTML =
+    '<div class="back" data-close></div>' +
+    '<div class="panel" role="dialog" aria-modal="true" aria-label="طلبك">' +
+      '<div class="head"><h3>طلبك</h3><button type="button" class="x" data-close aria-label="قفل">\u00d7</button></div>' +
+      '<div class="body">' +
+        '<div class="lst"></div>' +
+        '<div class="tp" role="radiogroup" aria-label="نوع الطلب">' +
+          '<label><input type="radio" name="ordtype" value="توصيل" checked><span>توصيل</span></label>' +
+          '<label><input type="radio" name="ordtype" value="استلام من الفرع"><span>استلام من الفرع</span></label>' +
+        '</div>' +
+        '<label class="f">الاسم<input id="ordname" type="text" placeholder="الاسم (اختياري)" autocomplete="name" enterkeyhint="next"></label>' +
+        '<label class="f" id="ordaddrwrap">العنوان بالتفصيل<input id="ordaddr" type="text" placeholder="العنوان بالتفصيل" autocomplete="street-address"></label>' +
+        '<label class="f">ملاحظات<input id="ordnote" type="text" placeholder="ملاحظات على الطلب (اختياري)"></label>' +
+        '<div class="tot"><span>الإجمالي</span><b class="tt">0 جنيه</b></div>' +
+        '<p class="hint" id="ordhint">بدون رسوم التوصيل</p>' +
+        '<p class="err" id="orderr" hidden></p>' +
+      '</div>' +
+      '<div class="foot"><button type="button" class="send" id="ordsend">ابعت الطلب على واتساب</button>' +
+      '<p class="small">هيفتح واتساب برسالة الطلب جاهزة — ابعت بس</p></div>' +
+    '</div>';
+  document.body.appendChild(sheet);
+
+  var send = sheet.querySelector('#ordsend');
+  var addrWrap = sheet.querySelector('#ordaddrwrap');
+  var errEl = sheet.querySelector('#orderr');
+
+  function list() {
+    var box = sheet.querySelector('.lst'), h = '';
+    seq.forEach(function (k) {
+      var q = qty(k);
+      if (!q) return;
+      var it = items[k];
+      h += '<div class="li"><div class="nm2"><b>' + it.n + '</b><span>' + it.en + '</span></div>' +
+        '<div class="sq" data-k="' + k + '"><button type="button" data-a="-" aria-label="قلل ' + it.n + '">\u2212</button>' +
+        '<b>' + q + '</b><button type="button" data-a="+" aria-label="زود ' + it.n + '">+</button></div>' +
+        '<div class="lp">' + (q * it.p) + ' جنيه</div></div>';
+    });
+    box.innerHTML = h || '<p class="empty2">السلة فاضية — اختار من المنيو الأول.</p>';
+    sheet.querySelector('.tt').textContent = total() + ' جنيه';
+    if (send) send.disabled = !count();
+  }
+
+  function type() {
+    var r = sheet.querySelector('input[name="ordtype"]:checked');
+    return r ? r.value : 'توصيل';
+  }
+  function syncType() {
+    var d = type() === 'توصيل';
+    addrWrap.style.display = d ? '' : 'none';
+    var hint = sheet.querySelector('#ordhint');
+    hint.textContent = 'بدون رسوم التوصيل';
+    hint.style.display = d ? '' : 'none';
+    errEl.hidden = true;
+  }
+  sheet.addEventListener('change', function (e) {
+    if (e.target.name === 'ordtype') syncType();
+  });
+
+  function open() {
+    sheet.hidden = false;
+    barEl.hidden = true;
+    document.body.style.overflow = 'hidden';
+    list(); syncType();
+    setTimeout(function () { var i = sheet.querySelector('#ordname'); if (i) i.focus(); }, 120);
+  }
+  function close() {
+    sheet.hidden = true;
+    document.body.style.overflow = '';
+    bar();
+  }
+  sheet.addEventListener('click', function (e) {
+    if (e.target.hasAttribute('data-close')) { close(); return; }
+    var b = e.target.closest ? e.target.closest('.sq button') : null;
+    if (b) add(b.parentNode.getAttribute('data-k'), b.getAttribute('data-a') === '+' ? 1 : -1);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !sheet.hidden) close();
+  });
+  document.getElementById('ordgo').addEventListener('click', open);
+
+  /* ---------- whatsapp ---------- */
+  function msg() {
+    var t = type();
+    var name = sheet.querySelector('#ordname').value.trim();
+    var addr = sheet.querySelector('#ordaddr').value.trim();
+    var note = sheet.querySelector('#ordnote').value.trim();
+    var L = ['طلب جديد من منيو ' + (M.brand || 'Elite Cafe'), ''];
+    if (name) L.push('الاسم: ' + name);
+    L.push('نوع الطلب: ' + t);
+    if (t === 'توصيل' && addr) L.push('العنوان: ' + addr);
+    L.push('', 'الأصناف:');
+    var i = 0;
+    seq.forEach(function (k) {
+      var q = qty(k); if (!q) return;
+      i++;
+      L.push(i + '- ' + items[k].n + ' × ' + q + ' = ' + (q * items[k].p) + ' جنيه');
+    });
+    L.push('', 'الإجمالي: ' + total() + ' جنيه');
+    if (t === 'توصيل') L.push('(بدون رسوم التوصيل)');
+    if (note) L.push('', 'ملاحظات: ' + note);
+    return L.join('\n');
+  }
+
+  function sendOrder() {
+    if (!count()) return;
+    if (type() === 'توصيل' && !sheet.querySelector('#ordaddr').value.trim()) {
+      errEl.textContent = 'من فضلك اكتب العنوان للتوصيل';
+      errEl.hidden = false;
+      sheet.querySelector('#ordaddr').focus();
+      return;
+    }
+    errEl.hidden = true;
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg());
+    var a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  send.addEventListener('click', sendOrder);
+
+  /* ---------- footer whatsapp link ---------- */
+  var call = document.getElementById('call');
+  if (call) {
+    var wa = document.createElement('a');
+    wa.className = 'call wa';
+    wa.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('مرحبًا ' + (M.brand || 'Elite Cafe') + '! عايز أطلب من المنيو.');
+    wa.target = '_blank';
+    wa.rel = 'noopener noreferrer';
+    wa.textContent = 'اطلب على واتساب · ' + rawPhone;
+    call.parentNode.insertBefore(wa, call.nextSibling);
+  }
+
+  /* hook for checks */
+  window.__eliteOrder = { msg: msg, total: total, count: count };
+
+  paintAll();
+  bar();
+})();
+
+</script>
+</body>
+</html>
